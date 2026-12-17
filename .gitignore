@@ -4,7 +4,7 @@ venv/
 .venv/
 
 # Trained machine learning model
-bank_model.pkl
+/models/bank_depositor_model.pkl
 
 # Python cache files
 __pycache__/

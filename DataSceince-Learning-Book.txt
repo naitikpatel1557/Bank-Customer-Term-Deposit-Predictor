@@ -1,0 +1,4 @@
+What is outlier?
+what is Encoder?
+what is pipeline?
+What is co-relation chart?
