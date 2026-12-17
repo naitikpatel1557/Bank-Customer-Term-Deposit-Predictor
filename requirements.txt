@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+category-encoders
+xgboost
+joblib
+streamlit
+jupyter
+notebook
